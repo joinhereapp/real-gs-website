@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>real G's Podcast | s*k park & M1 Starbucks Muhabbetleri</title>
+    <meta name="description" content="real G's podcasti resmi websitesi. Kerem ve ekibinin s*k parkta ve M1 Starbucks'ta kaydettiği, gırgır şamata, bol makara ve samimi sohbetler. Spotify ve YouTube yayınları burada!">
+    
+    <!-- CSS Dosyası -->
+    <link rel="stylesheet" href="style.css?v=8">
+    
+    <!-- Favicon (Emoji favicon) -->
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🎙️</text></svg>">
+</head>
+<body>
+
+    <!-- Üst Menü -->
+    <header>
+        <div class="container nav-container">
+            <a href="#" class="logo">
+                real <span>G's</span>
+            </a>
+            <nav>
+                <ul>
+                    <li><a href="#yayinlar">Yayınlar</a></li>
+                    <li><a href="#biz-kimiz">Biz Kimiz?</a></li>
+                    <li><a href="#studyo">Stüdyolar</a></li>
+                    <li><a href="#bolumler">Bölümlerimiz</a></li>
+                    <li><a href="#oneriler">Öneri & İletişim</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container">
+        
+        <!-- Hero (Giriş) Bölümü -->
+        <section class="hero">
+            <div class="hero-content">
+                <div class="hero-badge">s*k park priw hesabı</div>
+                <h1 class="hero-title">real <span>G's</span> Podcast</h1>
+                <!-- Minimal Cıngıl Oynatıcı (Seekbar) -->
+                <div class="minimal-audio-player">
+                    <audio id="audio-cingil" src="assets/cingil.mp3"></audio>
+                    <button class="player-control-btn" onclick="toggleAudio('cingil')">
+                        <span class="play-icon">▶</span>
+                        <span class="pause-icon" style="display:none;">⏸</span>
+                    </button>
+                    <div class="player-progress-container" onclick="seekAudio(event)">
+                        <div class="player-progress-bar" id="player-progress"></div>
+                    </div>
+                    <div class="player-time" id="player-time-display">0:00 / 0:08</div>
+                </div>
+
+                <div class="hero-buttons-container">
+                    <div class="hero-buttons">
+                        <a href="https://open.spotify.com/show/1JAAe5LhdzPTzADq2wlB4X" target="_blank" class="btn btn-primary">
+                            🟢 Spotify'da Dinle
+                        </a>
+                        <a href="https://youtu.be/Bygpj3A7_eQ" target="_blank" class="btn btn-secondary">
+                            🔴 YouTube'da İzle
+                        </a>
+                    </div>
+                    <div class="hero-buttons-bottom">
+                        <a href="https://podcasts.apple.com/tr/podcast/real-gs/id1896025315" target="_blank" class="btn btn-secondary apple-btn">
+                            🍎 Apple Podcasts'te Dinle
+                        </a>
+                    </div>
+                </div>
+            </div>
+            <div class="hero-image-wrapper">
+                <!-- Orijinal Kapak Fotoğrafı -->
+                <img src="assets/cover.png" alt="real G's Podcast Kapak Resmi" class="hero-img">
+            </div>
+        </section>
+
+        <!-- Yayınlar (Spotify & YouTube) -->
+        <section id="yayinlar" class="media-section">
+            <div class="sketch-box media-wrapper">
+                <h2>Son Yayınlar</h2>
+                <p style="margin-bottom: 25px;">Goygoyu kaçırmamak için hemen aşağıdan son videomuza göz atabilir veya Spotify'da dinleyebilirsiniz.</p>
+                
+                <div class="media-tabs">
+                    <button class="tab-btn active" onclick="switchTab('youtube')">📺 YouTube Son Bölüm</button>
+                    <button class="tab-btn" onclick="switchTab('spotify')">🎵 Spotify'da Dinle</button>
+                </div>
+
+                <!-- YouTube Bölümü -->
+                <div id="tab-youtube" class="media-container">
+                    <div class="media-card video-card">
+                        <iframe src="https://www.youtube.com/embed/Bygpj3A7_eQ?si=_fhulBzPsuZTQxNC" title="real G's YouTube Oynatıcı" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+                    </div>
+                </div>
+
+                <!-- Spotify Bölümü -->
+                <div id="tab-spotify" class="media-container" style="display: none;">
+                    <div class="media-card spotify-card">
+                        <iframe src="https://open.spotify.com/embed/show/1JAAe5LhdzPTzADq2wlB4X?utm_source=generator&theme=0" width="100%" height="100%" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Biz Kimiz? -->
+        <section id="biz-kimiz" class="about">
+            <div class="about-grid">
+                <div class="about-story">
+                    <h2>Biz Kimiz?</h2>
+                    <p>
+                        s*k parkta otururken tamamen dümenden, bir anda ses kaydı alarak baş barista <span>Taban</span> ile çıktığımız podcast yolculuğumuz, konseptin bir anda sarmasıyla bu noktaya kadar geldi.
+                    </p>
+                    <div class="highlight-box">
+                        "Sıfır prodüksiyon, sıfır ön hazırlık ile kayıt aldığımız podcastimizi, Instagram priv hesabınıza benzetebilirsiniz."
+                    </div>
+                    <p>
+                        Aslında bizim için tamamen aynı amaca hizmet ediyor: Samimi, filtresiz ve sadece en yakın arkadaşlarınızla paylaşacağınız türden bir gırgır şamata!
+                    </p>
+                </div>
+                <div class="about-image">
+                    <!-- Retro Brutalist Kutu içinde podcast manifestosu -->
+                    <div class="sketch-box" style="text-align: center; border-color: var(--neon-green); display: flex; flex-direction: column; justify-content: center; align-items: center; min-height: 250px; padding: 25px;">
+                        <h3 style="color: var(--neon-green); margin-bottom: 25px; text-transform: uppercase; letter-spacing: 2px; font-size: 1rem;">real G's Manifestosu</h3>
+                        <p style="font-family: var(--font-heading); font-size: 1.5rem; font-weight: 800; line-height: 1.5; color: var(--text-white); text-transform: uppercase; margin: 0; letter-spacing: 0.5px;">
+                            real starda kahve içeriz,<br>
+                            s*k parkta çitlek kola.<br>
+                            <span style="color: var(--neon-green); text-shadow: 0 0 10px var(--neon-green-glow); display: inline-block; margin-top: 12px; font-size: 1.8rem;">hayat bu!</span>
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Stüdyolarımız (Kayıt Mekanları) -->
+        <section id="studyo" class="locations">
+            <h2 style="margin-bottom: 10px;">En Favori Stüdyomuz?</h2>
+            <p>Hangi kayıt mekanımızda goygoy daha çok sarıyor? Aşağıdan favori stüdyona oyunu fırlat!</p>
+            
+            <div class="location-grid">
+                <!-- Mekan 1: s*k park -->
+                <div class="sketch-box location-card" onclick="castVote('sik-park')">
+                    <div class="location-header">
+                        <h3 class="location-title">s*k park</h3>
+                        <span class="location-badge">Açık Hava</span>
+                    </div>
+                    
+                    <div class="vote-container">
+                        <span class="vote-count" id="vote-count-sik-park">154</span>
+                        <span class="vote-label">Oy</span>
+                    </div>
+                    
+                    <div class="vote-overlay">
+                        <span class="vote-icon">⚡</span>
+                        <span class="vote-text">Oy Ver!</span>
+                    </div>
+                </div>
+
+                <!-- Mekan 2: M1 Starbucks -->
+                <div class="sketch-box location-card" onclick="castVote('m1-starbucks')">
+                    <div class="location-header">
+                        <h3 class="location-title">M1 Starbucks</h3>
+                        <span class="location-badge">V.I.P. Kapalı</span>
+                    </div>
+                    
+                    <div class="vote-container">
+                        <span class="vote-count" id="vote-count-m1-starbucks">128</span>
+                        <span class="vote-label">Oy</span>
+                    </div>
+                    
+                    <div class="vote-overlay">
+                        <span class="vote-icon">☕</span>
+                        <span class="vote-text">Oy Ver!</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Öne Çıkan Bölümler & Alıntı Üreteci -->
+        <section id="bolumler" class="soundboard">
+            <h2>Öne Çıkan Bölümler</h2>
+            <p>Spotify kanalımızdaki en popüler, goygoyu ve makarası en bol olan öne çıkan bölümlerimiz.</p>
+
+            <div class="episodes-grid" id="episodes-container">
+                <!-- Canlı Spotify Bölüm Kartları -->
+                <div class="sketch-box episode-card">
+                    <div class="episode-icon">☕</div>
+                    <h3 class="episode-title">baş barista TABAN</h3>
+                    <a href="https://open.spotify.com/episode/1ChFF1eRpxyRKVIKnBblW3?si=d5b1768058454059" target="_blank" class="btn btn-secondary" style="margin-top: 15px; padding: 8px 16px; font-size: 0.9rem;">
+                        🟢 Spotify'da Dinle
+                    </a>
+                </div>
+
+                <div class="sketch-box episode-card">
+                    <div class="episode-icon">🚗</div>
+                    <h3 class="episode-title">egea emre</h3>
+                    <a href="https://open.spotify.com/episode/7MtSLyS9kY2NN0ZKvkwF1m?si=f673141bd7b7477a" target="_blank" class="btn btn-secondary" style="margin-top: 15px; padding: 8px 16px; font-size: 0.9rem;">
+                        🟢 Spotify'da Dinle
+                    </a>
+                </div>
+
+                <div class="sketch-box episode-card">
+                    <div class="episode-icon">🧠</div>
+                    <h3 class="episode-title">halı yıkamacı psikolok</h3>
+                    <a href="https://open.spotify.com/episode/6ImeIToJFyIKwRACyZaE1k?si=8799b8d7ebb94e95" target="_blank" class="btn btn-secondary" style="margin-top: 15px; padding: 8px 16px; font-size: 0.9rem;">
+                        🟢 Spotify'da Dinle
+                    </a>
+                </div>
+            </div>
+
+            <!-- Makara Üreteci -->
+            <div class="sketch-box quote-generator" style="margin-top: 40px;">
+                <h3 class="quote-title">🗣️ Makara Kazanı (Rastgele Alıntı)</h3>
+                <div class="quote-display" id="quote-text">
+                    Yükleniyor...
+                </div>
+                <div class="quote-author" id="quote-author">
+                    - real G's
+                </div>
+                <button class="btn btn-primary" onclick="generateQuote()">
+                    🔄 Yeni Makara Çek
+                </button>
+            </div>
+        </section>
+
+        <!-- Öneriler ve Geri Bildirim -->
+        <section id="oneriler" class="feedback">
+            <div class="feedback-container">
+                <div class="feedback-intro">
+                    <h2>Bize Yazın & Konu Önerin</h2>
+                    <p>
+                        Bir sonraki yayında ne konuşalım? Hangi park bankında buluşalım? Veya Starbucks'ta bize yer ayırmak mı istiyorsunuz?
+                    </p>
+                    <p>
+                        Aşağıdaki form üzerinden ekibe "makara" mesajlarınızı, konu önerilerinizi veya laf sokmalarınızı iletebilirsiniz. 
+                    </p>
+                    <p style="color: var(--neon-green); font-weight: bold;">
+                        real G'ler her geri bildirimi ciddiyetle (aslında gırgırla) okur.
+                    </p>
+                </div>
+                
+                <div class="sketch-box">
+                    <form id="suggestion-form" onsubmit="handleFormSubmit(event)">
+                        
+                        <div class="form-group">
+                            <label class="form-label" for="user-name">İsim</label>
+                            <input class="form-input" type="text" id="user-name" name="name" required placeholder="Örn: Kerem">
+                        </div>
+                        <div class="form-group">
+                            <label class="form-label" for="user-topic">Konu Önerin (İsteğe Bağlı)</label>
+                            <input class="form-input" type="text" id="user-topic" name="topic" placeholder="Örn: Starbucks'taki Garip Sipariş Tipleri">
+                        </div>
+                        <div class="form-group">
+                            <label class="form-label" for="user-message">Makara Mesajınız / Lafınız</label>
+                            <textarea class="form-input" id="user-message" name="message" required placeholder="Mesajınızı buraya dökün gitsin..."></textarea>
+                        </div>
+                        <button class="btn btn-primary" type="submit" style="width: 100%;">
+                            ⚡ Mesajı Fırlat
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-socials">
+                <a href="https://open.spotify.com/show/1JAAe5LhdzPTzADq2wlB4X" target="_blank" class="social-link">🟢 Spotify</a>
+                <a href="https://youtu.be/Bygpj3A7_eQ" target="_blank" class="social-link">🔴 YouTube</a>
+                <a href="https://podcasts.apple.com/tr/podcast/real-gs/id1896025315" target="_blank" class="social-link">🍎 Apple Podcasts</a>
+                <a href="https://www.instagram.com/kerems.ahin?igsh=MWZhcDRvYnR0eTQ1ag==" target="_blank" class="social-link">📸 Instagram</a>
+            </div>
+            <p class="footer-credits">
+                &copy; 2026 <span>real G's</span> Podcast. Her hakkı park bankında saklıdır.
+            </p>
+        </div>
+    </footer>
+
+    <!-- JS Dosyası -->
+    <script src="script.js?v=8"></script>
+</body>
+</html>
