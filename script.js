@@ -124,7 +124,15 @@ const quotes = [
     { text: "Bir sonraki bölümde benim Ciğerci Bahattin anılarımı dinlemek istiyorsanız like atmayı unutmayın!", author: "Berk" },
     { text: "Ciğerci Bahattin'deki anılardan kot pantolonunuza koyduğunuz içli köfteyi bu bölüme ekler miydiniz?", author: "Emre" },
     { text: "M1 Real Starbucks denince akla gelen eleman benim moruk.", author: "Buğra Taban" },
-    { text: "Acemi baristalar içecek başında vefat edebilir, umrumda olmaz. Kasamın başında yumuşak içim satarım.", author: "Buğra Taban" }
+    { text: "Acemi baristalar içecek başında vefat edebilir, umrumda olmaz. Kasamın başında yumuşak içim satarım.", author: "Buğra Taban" },
+    { text: "Yeni karakter açıyoruz Real G'sde. Ben Yiğit Aydın ama insanlar bana Yiğit Alpaydın veya Yiğit Ali Aydın der.", author: "Yiğit Aydın" },
+    { text: "Her bölümde Buğra Taban'ın ismi geçiyor, kafa yiyeceğim artık. Daha dakika birde lavuğun ismi geçti. Taban adam yani, giriyor her yere.", author: "Yiğit Aydın" },
+    { text: "Psikolog olarak halı yıkamacılık yapacağım. Terapi olarak da farklı paketler düşünüyorum; büyük halı verene daha uzun süre terapi.", author: "Yiğit Aydın (Halı Yıkamacı Psikolog)" },
+    { text: "Bu park o kadar s*k bir park ki; bomboş adamlar gecenin 3'ünde birleşip sabaha kadar muhabbet edebiliyor.", author: "Yiğit Aydın" },
+    { text: "Belki de biz çok s*k bir ekibizdir ve bundan dolayı gittiğimiz park da s*k park olmuştur.", author: "Yiğit Aydın" },
+    { text: "Zula oynarken attığım bir 200 TL var, bir de Clash Royale'e başlarken büyücü almak için 80 liralık bir ödeme yapmıştım.", author: "Yiğit Aydın" },
+    { text: "Antalya Block 3 konserinde zıpladığım için bacağım sakat kaldı. Doktora gittik, kolajenle beslen dedi.", author: "Yiğit Aydın" },
+    { text: "Bisikletin sağlam tarafı yok ki, sahibi gibi... Gerçekten sağlam bir yeri yok.", author: "Kerem" }
 ];
 
 let lastQuoteIndex = -1;
